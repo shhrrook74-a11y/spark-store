@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Arrivals — SPARK</title>
+  <meta name="description" content="Shop the new SPARK collection — quiet silhouettes, natural fabrics, made to be kept.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/assistant-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem("spark-lang") || "en";
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+        if (lang === "ar") {
+          document.documentElement.classList.add("i18n-pending");
+          window.setTimeout(function () {
+            document.documentElement.classList.remove("i18n-pending");
+          }, 1600);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/app.js"></script>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="page-collection" data-page="collection">
+  <a class="skip-link" href="#main" data-en="Skip to content" data-ar="تخطَّ إلى المحتوى">Skip to content</a>
+
+  <div class="announcement" aria-label="Announcements">
+    <div class="announcement__track">
+      <div class="announcement__item is-active">
+        <a href="collection.html" data-en="Shop our new arrivals" data-ar="تسوّقي وصل حديثًا">Shop our new arrivals</a>
+      </div>
+      <div class="announcement__item">
+        <a href="index.html#lookbook" data-en="Get inspired by our lookbook" data-ar="استلهمي من دفتر الإطلالات">Get inspired by our lookbook</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" aria-label="Header">
+    <div class="site-header__inner">
+      <div class="site-header__side">
+        <button class="header-icon" type="button" data-open-menu aria-label="Open menu" data-en-aria="Open menu" data-ar-aria="افتحي القائمة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+        </button>
+      </div>
+      <div class="site-header__center">
+        <a class="logo" href="index.html" aria-label="SPARK — home">SPARK</a>
+      </div>
+      <div class="site-header__side header-right">
+        <button class="header-icon" type="button" data-open-search aria-label="Search" data-en-aria="Search" data-ar-aria="بحث">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="10.2" cy="10.2" r="7.2"/><path d="M15.5 15.5 21 21"/></svg>
+        </button>
+        <button class="header-icon" type="button" data-open-cart aria-label="Open bag" data-en-aria="Open bag" data-ar-aria="افتحي الحقيبة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.2 8h13.6l1.1 12.1H4.1L5.2 8Z"/><path d="M15.9 8V6.3a3.9 3.9 0 0 0-7.8 0V8"/></svg>
+          <span class="cart-count" data-cart-count aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-hero">
+        <h1 data-en="New Arrivals" data-ar="وصل حديثًا">New Arrivals</h1>
+        <p data-en="Quiet silhouettes and natural fabrics, cut in small batches. The latest from our studio and workshop." data-ar="قصات هادئة وأقمشة طبيعية، تُقص بكميات صغيرة. أحدث ما خرج من الاستوديو والورشة.">Quiet silhouettes and natural fabrics, cut in small batches. The latest from our studio and workshop.</p>
+      </div>
+
+      <div class="collection-toolbar">
+        <div class="filters" aria-label="Filter by category">
+          <button class="filter-btn is-active" type="button" data-filter="all" data-en="All" data-ar="الكل">All</button>
+          <button class="filter-btn" type="button" data-filter="tops" data-en="Tops" data-ar="التوب">Tops</button>
+          <button class="filter-btn" type="button" data-filter="dresses" data-en="Dresses" data-ar="الفساتين">Dresses</button>
+          <button class="filter-btn" type="button" data-filter="trousers" data-en="Trousers" data-ar="البناطيل">Trousers</button>
+          <button class="filter-btn" type="button" data-filter="outerwear" data-en="Outerwear" data-ar="الجاكيتات">Outerwear</button>
+        </div>
+        <div class="sort-wrap">
+          <label for="sort-select" data-en="Sort by" data-ar="ترتيب حسب">Sort by</label>
+          <select id="sort-select" data-sort>
+            <option value="featured" data-en="Featured" data-ar="المميزة">Featured</option>
+            <option value="price-asc" data-en="Price, low to high" data-ar="السعر: من الأقل للأعلى">Price, low to high</option>
+            <option value="price-desc" data-en="Price, high to low" data-ar="السعر: من الأعلى للأقل">Price, high to low</option>
+            <option value="newest" data-en="Newest" data-ar="الأحدث">Newest</option>
+          </select>
+        </div>
+        <span class="collection-count" data-collection-count aria-live="polite"></span>
+      </div>
+
+      <div class="collection-grid" data-products="collection"></div>
+    </div>
+  </main>
+
+  <footer class="footer" id="newsletter">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h3 data-en="Company" data-ar="الشركة">Company</h3>
+          <div class="footer__links">
+            <a href="index.html#story" data-en="Company" data-ar="الشركة">Company</a>
+            <a href="index.html#story" data-en="Story" data-ar="قصتنا">Story</a>
+            <a href="index.html#journal" data-en="Journal" data-ar="المجلة">Journal</a>
+            <a href="index.html#questions" data-en="Shipping" data-ar="الشحن">Shipping</a>
+            <a href="index.html#questions" data-en="Returns" data-ar="الإرجاع">Returns</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h3 data-en="Collections" data-ar="المجموعات">Collections</h3>
+          <div class="footer__links">
+            <a href="collection.html" data-en="New Arrivals" data-ar="وصل حديثًا">New Arrivals</a>
+            <a href="collection.html?filter=dresses" data-en="Dresses" data-ar="الفساتين">Dresses</a>
+            <a href="collection.html?filter=tops" data-en="Tops" data-ar="التوب">Tops</a>
+            <a href="collection.html?filter=trousers" data-en="Trousers" data-ar="البناطيل">Trousers</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h3 data-en="Favorites" data-ar="المفضلة">Favorites</h3>
+          <div class="footer__links">
+            <a href="product.html?id=akari-top" data-en="Akari Top" data-ar="توب أكاري">Akari Top</a>
+            <a href="product.html?id=yara-blazer" data-en="Yara Blazer" data-ar="بليزر يارا">Yara Blazer</a>
+            <a href="product.html?id=adele-trousers" data-en="Adele Trousers" data-ar="بنطال أديل">Adele Trousers</a>
+            <a href="product.html?id=tova-knit" data-en="Tova Knit Tunic" data-ar="تونيك توفا">Tova Knit Tunic</a>
+          </div>
+        </div>
+        <div class="footer__col footer__newsletter">
+          <h3 data-en="Newsletter" data-ar="النشرة البريدية">Newsletter</h3>
+          <p data-en="Early access, private appointments and 10% off your first order." data-ar="وصول مبكر، مواعيد خاصة، وخصم ١٠٪ على طلبك الأول.">Early access, private appointments and 10% off your first order.</p>
+          <form class="newsletter js-newsletter" novalidate>
+            <label class="sr-only" for="footer-email-collection" data-en="Email address" data-ar="البريد الإلكتروني">Email address</label>
+            <input id="footer-email-collection" type="email" name="email" autocomplete="email" placeholder="Email address" data-en-placeholder="Email address" data-ar-placeholder="البريد الإلكتروني" required>
+            <button type="submit" aria-label="Subscribe" data-en-aria="Subscribe" data-ar-aria="اشتراك">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg>
+            </button>
+          </form>
+          <p class="footer__note" data-en="By subscribing you agree to our privacy policy. Unsubscribe any time." data-ar="بالاشتراك أنت توافقين على سياسة الخصوصية. يمكنك إلغاء الاشتراك في أي وقت.">By subscribing you agree to our privacy policy. Unsubscribe any time.</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__selectors">
+          <div class="pill-select">
+            <label class="sr-only" for="currency-collection" data-en="Currency" data-ar="العملة">Currency</label>
+            <select id="currency-collection" data-currency-select>
+              <option value="EUR">France (EUR €)</option>
+            </select>
+          </div>
+          <button class="lang-btn" type="button" aria-label="Switch language">العربية</button>
+        </div>
+        <div class="footer__payments" aria-label="Accepted payment methods">
+          <span class="pay pay--visa">VISA</span><span class="pay pay--mc" role="img" aria-label="Mastercard"><i></i><i></i></span><span class="pay pay--amex">AMEX</span><span class="pay pay--pp">PayPal</span><span class="pay pay--ap">Apple Pay</span><span class="pay pay--shop">Shop Pay</span>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <a href="index.html#questions" data-en="Privacy" data-ar="الخصوصية">Privacy</a>
+        <a href="index.html#questions" data-en="Terms" data-ar="الشروط">Terms</a>
+        <a href="index.html#questions" data-en="Shipping &amp; Returns" data-ar="الشحن والإرجاع">Shipping &amp; Returns</a>
+      </div>
+      <div class="footer__copy">
+        <span>© <span data-year>2026</span> <span data-en="Spark Studio. All rights reserved." data-ar="سبارك ستوديو. جميع الحقوق محفوظة.">Spark Studio. All rights reserved.</span></span>
+        <span data-en="A design study. Imagery via Pexels." data-ar="دراسة تصميم. الصور من Pexels.">A design study. Imagery via Pexels.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Menu -->
+  <div class="overlay menu-overlay" id="menu-overlay" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="overlay__scrim" data-overlay-scrim></div>
+    <div class="overlay__panel menu-panel">
+      <div class="menu-panel__main">
+        <div class="menu-panel__top">
+          <a class="logo" href="index.html" aria-label="SPARK — home">SPARK</a>
+          <button class="overlay__close" type="button" data-close-overlay aria-label="Close menu" data-en-aria="Close menu" data-ar-aria="إغلاق القائمة">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <nav class="menu-nav" aria-label="Primary">
+          <a href="collection.html"><span class="menu-num">01</span><span class="menu-label" data-en="New Arrivals" data-ar="وصل حديثًا">New Arrivals</span></a>
+          <a href="collection.html?filter=dresses"><span class="menu-num">02</span><span class="menu-label" data-en="Dresses" data-ar="الفساتين">Dresses</span></a>
+          <a href="collection.html?filter=tops"><span class="menu-num">03</span><span class="menu-label" data-en="Tops" data-ar="التوب">Tops</span></a>
+          <a href="collection.html?filter=trousers"><span class="menu-num">04</span><span class="menu-label" data-en="Trousers" data-ar="البناطيل">Trousers</span></a>
+          <a href="index.html#lookbook"><span class="menu-num">05</span><span class="menu-label" data-en="The Lookbook" data-ar="دفتر الإطلالات">The Lookbook</span></a>
+          <a href="index.html#story"><span class="menu-num">06</span><span class="menu-label" data-en="Our Story" data-ar="قصتنا">Our Story</span></a>
+          <a href="index.html#journal"><span class="menu-num">07</span><span class="menu-label" data-en="Journal" data-ar="المجلة">Journal</span></a>
+        </nav>
+        <div class="menu-panel__bottom">
+          <div class="menu-sub">
+            <a href="index.html#questions" data-en="Shipping" data-ar="الشحن">Shipping</a>
+            <a href="index.html#questions" data-en="Returns" data-ar="الإرجاع">Returns</a>
+            <a href="index.html#questions" data-en="FAQ" data-ar="الأسئلة الشائعة">FAQ</a>
+            <a href="mailto:studio@spark.example" data-en="Contact" data-ar="تواصلي معنا">Contact</a>
+          </div>
+          <div class="menu-actions"><button class="lang-btn" type="button" aria-label="Switch language">العربية</button></div>
+        </div>
+      </div>
+      <figure class="menu-panel__side">
+        <img src="assets/img/lookbook.jpg" alt="Cream tailoring from the SPARK lookbook" width="1000" height="1333" loading="lazy">
+        <figcaption data-en="Winter 2026 — The Lookbook" data-ar="شتاء ٢٠٢٦ — دفتر الإطلالات">Winter 2026 — The Lookbook</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Search -->
+  <div class="overlay search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="overlay__scrim" data-overlay-scrim></div>
+    <div class="overlay__panel search-panel">
+      <div class="search-panel__top">
+        <span class="logo" aria-hidden="true">SPARK</span>
+        <button class="overlay__close" type="button" data-close-overlay aria-label="Close search" data-en-aria="Close search" data-ar-aria="إغلاق البحث">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="search-wrap">
+        <h2 data-en="Search" data-ar="بحث">Search</h2>
+        <form class="search-form" data-search-form role="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="10.2" cy="10.2" r="7.2"/><path d="M15.5 15.5 21 21"/></svg>
+          <label class="sr-only" for="search-input-collection" data-en="Search products" data-ar="ابحثي في المنتجات">Search products</label>
+          <input id="search-input-collection" type="search" data-search-input autocomplete="off" placeholder="What are you looking for?" data-en-placeholder="What are you looking for?" data-ar-placeholder="عمّ تبحثين؟">
+        </form>
+        <div class="search-suggestions" aria-label="Popular searches">
+          <button type="button" data-search-term="top" data-en="Tops" data-ar="توب">Tops</button>
+          <button type="button" data-search-term="dress" data-en="Dresses" data-ar="فساتين">Dresses</button>
+          <button type="button" data-search-term="trousers" data-en="Trousers" data-ar="بناطيل">Trousers</button>
+          <button type="button" data-search-term="suit" data-en="Suits" data-ar="بدلات">Suits</button>
+        </div>
+        <div class="search-results" data-search-results aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart -->
+  <div class="overlay cart-overlay" id="cart-overlay" role="dialog" aria-modal="true" aria-label="Shopping bag">
+    <div class="overlay__scrim" data-overlay-scrim></div>
+    <div class="overlay__panel cart-panel">
+      <div class="cart-panel__head">
+        <h2><span data-en="Your bag" data-ar="سلتك">Your bag</span> <span class="cart-panel__count" data-cart-title-count>(0)</span></h2>
+        <button class="overlay__close" type="button" data-close-overlay aria-label="Close bag" data-en-aria="Close bag" data-ar-aria="إغلاق الحقيبة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="cart-panel__body" data-cart-body></div>
+      <div class="cart-panel__foot" data-cart-foot>
+        <div class="cart-subtotal"><span data-en="Subtotal" data-ar="الإجمالي">Subtotal</span><strong data-cart-subtotal>€0,00</strong></div>
+        <p class="cart-note" data-en="Taxes and shipping calculated at checkout." data-ar="تُحسب الضرائب والشحن عند الدفع.">Taxes and shipping calculated at checkout.</p>
+        <button class="btn" type="button" data-checkout data-en="Checkout" data-ar="إتمام الطلب">Checkout</button>
+        <a class="cart-continue" href="collection.html" data-en="Continue shopping" data-ar="متابعة التسوق">Continue shopping</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick view -->
+  <div class="overlay" id="quickview-overlay" role="dialog" aria-modal="true" aria-label="Quick view">
+    <div class="overlay__scrim" data-overlay-scrim></div>
+    <div class="overlay__panel modal-panel">
+      <button class="overlay__close modal-close" type="button" data-close-overlay aria-label="Close quick view" data-en-aria="Close quick view" data-ar-aria="إغلاق العرض السريع">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="quickview">
+        <div class="quickview__media"><img data-qv-image src="assets/img/product-top.jpg" alt="" width="900" height="1350"></div>
+        <div class="quickview__info">
+          <h2 data-qv-name>Akari Top</h2>
+          <p class="product-price"><span class="money" data-qv-price data-eur="163.95">€163,95</span></p>
+          <p class="product-desc" data-qv-desc></p>
+          <div class="option-row">
+            <div class="option-label"><span data-en="Size" data-ar="المقاس">Size</span></div>
+            <div class="size-options" data-qv-sizes></div>
+          </div>
+          <div class="option-row">
+            <div class="option-label"><span><span data-en="Color" data-ar="اللون">Color</span> <span class="color-name" data-qv-color-name>Sand</span></span></div>
+            <div class="swatches" data-qv-colors></div>
+          </div>
+          <div class="buy-actions">
+            <button class="btn btn--dark" type="button" data-qv-add data-en="Add to Cart" data-ar="أضيفي إلى السلة">Add to Cart</button>
+            <a class="text-link" data-qv-link href="product.html?id=akari-top" data-en="View full product details" data-ar="تفاصيل المنتج كاملة">View full product details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
